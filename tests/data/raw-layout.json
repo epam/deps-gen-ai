@@ -1,0 +1,104 @@
+{
+  "pages": [
+    {
+      "pageNumber": 1,
+      "paragraphs": [
+        {
+          "content": "This is the first paragraph on page 1.",
+          "id": "1"
+        },
+        {
+          "content": "This is the second paragraph on page 1.",
+          "id": "2"
+        },
+        {
+          "content": "tableCEll",
+          "id": "tableCell"
+        }
+      ],
+      "keyValuePairs": [
+        {
+          "key": {
+            "content": "Name",
+            "id": "3"
+          },
+          "value": {
+            "content": "John Doe",
+            "id": "4"
+          }
+        },
+        {
+          "key": {
+            "content": "Date",
+            "id": "5"
+          },
+          "value": {
+            "content": "2024-08-27",
+            "id": "6"
+          }
+        }
+      ],
+      "tables": [
+        {
+          "rowCount": 2,
+          "columnCount": 2,
+          "cells": [
+            {
+              "content": "Header 1",
+              "rowIndex": 0,
+              "columnIndex": 0,
+              "rowSpan": 1,
+              "columnSpan": 1
+            },
+            {
+              "content": "Header 2",
+              "rowIndex": 0,
+              "columnIndex": 1,
+              "rowSpan": 1,
+              "columnSpan": 1
+            },
+            {
+              "content": "Row 1, Col 1",
+              "rowIndex": 1,
+              "columnIndex": 0,
+              "rowSpan": 1,
+              "columnSpan": 1
+            },
+            {
+              "content": "Row 1, Col 2",
+              "rowIndex": 1,
+              "columnIndex": 1,
+              "rowSpan": 1,
+              "columnSpan": 1,
+              "paragraphId": "tableCell"
+            }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "id": "image1",
+          "title": "Image content here",
+          "description": "Description of the image"
+        },
+        {
+            "id": "image2",
+            "title": "Another image",
+            "description": "Another image description"
+        }
+      ]
+    },
+    {
+      "pageNumber": 2,
+      "paragraphs": [
+        {
+          "content": "This is the first paragraph on page 2.",
+          "id": "7"
+        }
+      ],
+      "keyValuePairs": [],
+      "tables": [],
+      "images": []
+    }
+  ]
+}

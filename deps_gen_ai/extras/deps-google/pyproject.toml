@@ -1,0 +1,14 @@
+[tool.poetry]
+name = "deps-google"
+version = "0.1.0"
+description = "Package for working with Google Generative AI Services"
+authors = ["Illia M <illia_m>"]
+
+[tool.poetry.dependencies]
+python = ">=3.9,<4.0"
+google-genai = "^1"
+langchain-google-genai = "^2.1.7"
+
+[build-system]
+requires = ["poetry-core>=1.0.0"]
+build-backend = "poetry.core.masonry.api"
